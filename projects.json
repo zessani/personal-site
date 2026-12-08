@@ -1,0 +1,56 @@
+[
+  {
+    "name": "FleetForeman",
+    "date": "Nov 2026",
+    "event": "HackArizona AGX (Top 3)",
+    "description": "Multi-agent system for a driverless tractor fleet.",
+    "tags": ["Python", "FastAPI", "Claude", "Three.js", "Docker"],
+    "github": "https://github.com/zessani/fleet-foreman",
+    "demo": "https://fleetforeman.onrender.com"
+  },
+  {
+    "name": "ztrace-bench",
+    "date": "Nov 2026",
+    "event": "micro1 Eval Hackathon",
+    "description": "Eval that checks whether coding agents honestly report their actions.",
+    "tags": ["Python", "Docker", "strace", "Linux", "LLM-as-judge"],
+    "github": "https://github.com/zessani/ztrace-bench",
+    "demo": ""
+  },
+  {
+    "name": "Neo",
+    "date": "Oct 2026",
+    "event": "Cal Hacks 13.0",
+    "description": "Autonomous finance desk.",
+    "tags": ["TypeScript", "SpacetimeDB", "Docker"],
+    "github": "https://github.com/zessani/calhacks-neo",
+    "demo": "https://access-desk-web.vercel.app"
+  },
+  {
+    "name": "ROCKEX",
+    "date": "Oct 2026",
+    "event": "HackHarvard 2026 (Top 3)",
+    "description": "Voice-driven AI rocket design lab.",
+    "tags": ["TypeScript", "Next.js", "xAI Realtime API", "Three.js"],
+    "github": "https://github.com/zessani/ROCKEX",
+    "demo": "https://spaxe-x.vercel.app"
+  },
+  {
+    "name": "Safeloop",
+    "date": "Apr 2026",
+    "event": "HackArizona 2026 (Top 2)",
+    "description": "Real-time disease surveillance system.",
+    "tags": ["Go", "Gemini", "React", "WebSockets"],
+    "github": "https://github.com/zessani/safeloop",
+    "demo": ""
+  },
+  {
+    "name": "Atmosphere",
+    "date": "Sep 2025",
+    "event": "HackMIT 2025",
+    "description": "Live music generation for AR glasses.",
+    "tags": ["Claude Vision API", "Suno AI", "Express", "TypeScript", "Redis"],
+    "github": "https://github.com/IBS27/atmosphere",
+    "demo": ""
+  }
+]
