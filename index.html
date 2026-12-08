@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Zayyan Zafar Essani, CS at the University of Arizona. Experience, projects, and hackathons.">
+  <title>Zayyan Zafar Essani</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#about">Skip to content</a>
+
+  <header class="nav">
+    <nav class="nav-inner" aria-label="Main">
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#hackathons">Hackathons</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button id="theme-toggle" class="theme-btn" type="button" aria-pressed="false" aria-label="Toggle dark mode">
+        <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true">
+          <circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.5"/>
+          <path d="M8 1.5 A6.5 6.5 0 0 1 8 14.5 Z" fill="currentColor"/>
+        </svg>
+        <span id="theme-label">Dark</span>
+      </button>
+    </nav>
+  </header>
+
+  <main class="wrap">
+    <section id="about" class="hero">
+      <h1>Zayyan Zafar Essani</h1>
+      <p class="tagline">CS @ University of Arizona</p>
+      <p class="bio">
+        Graduating December 2026. Learned to code at hackathons and builds AI tools and
+        full-stack apps. Looking for full-time SWE and AI roles on a fast-growing team where
+        I can own what I build.
+      </p>
+      <div class="buttons">
+        <a class="btn primary" href="mailto:zayyan.essani@gmail.com">Email</a>
+        <a class="btn" href="https://drive.google.com/file/d/1msexynXL4V2GvPgaaGN4R3FqiJ8KBAGD/view?usp=sharing" target="_blank" rel="noopener">Resume</a>
+        <a class="btn" href="https://github.com/zessani" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn" href="https://linkedin.com/in/zessani" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </section>
+
+    <section id="experience">
+      <h2>Experience</h2>
+      <ol class="timeline">
+        <li>
+          <h3>Software Engineer</h3>
+          <p class="meta">PwC | Eller Immersion Learning · Tucson, AZ</p>
+          <p class="date">Sep 2026 – Present</p>
+          <p>Works on an LLM evaluation platform and owns its orchestration layer.</p>
+        </li>
+        <li>
+          <h3>AI Fellow</h3>
+          <p class="meta">Handshake AI · Remote</p>
+          <p class="date">Feb 2026 – Aug 2026</p>
+          <p>Wrote coding-agent evaluations for a frontier AI lab and built Docker execution pipelines.</p>
+        </li>
+        <li>
+          <h3>Undergraduate Research Assistant</h3>
+          <p class="meta">University of Arizona A4 Lab · Tucson, AZ</p>
+          <p class="date">Nov 2025 – Present</p>
+          <p>Research on on-device biometric ML pipelines.</p>
+        </li>
+        <li>
+          <h3>Salesforce Developer</h3>
+          <p class="meta">UITS, University of Arizona · Tucson, AZ</p>
+          <p class="date">Sep 2024 – Jun 2025</p>
+          <p>Deployment pipelines and Salesforce work.</p>
+        </li>
+        <li>
+          <h3>Software Developer</h3>
+          <p class="meta">Arizona Institute for Resilience · Tucson, AZ</p>
+          <p class="date">Feb 2024 – Feb 2025</p>
+          <p>Full-stack work on climate research websites.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section id="skills">
+      <h2>Education and Skills</h2>
+      <div class="card edu">
+        <h3>University of Arizona</h3>
+        <p class="meta">B.S. Computer Science · GPA 3.5</p>
+        <p class="date">Aug 2023 – Dec 2026</p>
+      </div>
+
+      <div class="skill-group">
+        <h3>Languages and frontend</h3>
+        <ul class="chips">
+          <li class="chip">Python</li>
+          <li class="chip">TypeScript</li>
+          <li class="chip">JavaScript</li>
+          <li class="chip">Go</li>
+          <li class="chip">Java</li>
+          <li class="chip">C</li>
+          <li class="chip">SQL</li>
+          <li class="chip">React</li>
+          <li class="chip">Next.js</li>
+          <li class="chip">HTML5</li>
+          <li class="chip">CSS3</li>
+        </ul>
+      </div>
+
+      <div class="skill-group">
+        <h3>Backend and tools</h3>
+        <ul class="chips">
+          <li class="chip">FastAPI</li>
+          <li class="chip">Node.js</li>
+          <li class="chip">Express</li>
+          <li class="chip">Docker</li>
+          <li class="chip">GitHub Actions</li>
+          <li class="chip">PostgreSQL</li>
+          <li class="chip">MongoDB</li>
+          <li class="chip">WebSockets</li>
+        </ul>
+      </div>
+
+      <div class="skill-group">
+        <h3>AI and data</h3>
+        <ul class="chips">
+          <li class="chip">PyTorch</li>
+          <li class="chip">scikit-learn</li>
+          <li class="chip">LangChain</li>
+          <li class="chip">Pandas</li>
+          <li class="chip">NumPy</li>
+          <li class="chip">Redis</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div id="filters" class="filters" aria-label="Filter projects by tag">
+        <button class="filter active" type="button" aria-pressed="true">All</button>
+        <button class="filter" type="button" aria-pressed="false">Python</button>
+        <button class="filter" type="button" aria-pressed="false">TypeScript</button>
+        <button class="filter" type="button" aria-pressed="false">Docker</button>
+        <button class="filter" type="button" aria-pressed="false">Go</button>
+        <button class="filter" type="button" aria-pressed="false">Three.js</button>
+      </div>
+      <div id="project-grid" class="project-grid" aria-live="polite">
+        <p class="message">Loading projects...</p>
+      </div>
+    </section>
+
+    <section id="hackathons">
+      <h2>Hackathons</h2>
+      <ul class="hack-list">
+        <li><span class="hack-name">HackArizona AGX</span> <span class="badge">Top 3</span> <span class="date">Nov 2026</span></li>
+        <li><span class="hack-name">micro1 Eval Hackathon</span> <span class="date">Nov 2026</span></li>
+        <li><span class="hack-name">Cal Hacks 13.0</span> <span class="date">Oct 2026</span></li>
+        <li><span class="hack-name">HackHarvard 2026</span> <span class="badge">Top 3</span> <span class="date">Oct 2026</span></li>
+        <li><span class="hack-name">HackArizona 2026</span> <span class="badge">Top 2</span> <span class="date">Apr 2026</span></li>
+        <li><span class="hack-name">HackMIT 2025</span> <span class="date">Sep 2025</span></li>
+        <li><span class="hack-name">LAHacks 2025</span> <span class="date">Apr 2025</span></li>
+        <li><span class="hack-name">Hack Arizona 2025</span> <span class="date">Mar 2025</span></li>
+        <li><span class="hack-name">CalHacks 2024</span> <span class="date">Oct 2024</span></li>
+        <li><span class="hack-name">SunHacks 2023</span> <span class="date">Nov 2023</span></li>
+      </ul>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <ul class="contact-list">
+        <li>Email: <a href="mailto:zayyan.essani@gmail.com">zayyan.essani@gmail.com</a></li>
+        <li>GitHub: <a href="https://github.com/zessani" target="_blank" rel="noopener">github.com/zessani</a></li>
+        <li>LinkedIn: <a href="https://linkedin.com/in/zessani" target="_blank" rel="noopener">linkedin.com/in/zessani</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Zayyan Zafar Essani · <span id="year">2026</span></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
