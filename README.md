@@ -10,12 +10,11 @@ Only HTML, CSS, and plain JavaScript, the tools covered in class. It uses no fra
 libraries, CDNs, npm packages, build step, or server code.
 
 - **HTML** for the page and its sections
-- **CSS** for the layout, light and dark colors, and one media query for phones
+- **CSS** for the layout, colors, and one media query for phones
 - **JavaScript** for:
   - loading `projects.json` with `fetch` and building the project cards with
     `createElement` and `appendChild`
   - filtering projects by tag without reloading the page
-  - the light and dark toggle, which `localStorage` remembers
 
 ## Files
 
@@ -23,7 +22,7 @@ libraries, CDNs, npm packages, build step, or server code.
 | --- | --- |
 | `index.html` | The page |
 | `style.css` | All styles |
-| `script.js` | Projects, filters, theme toggle |
+| `script.js` | Projects and filters |
 | `projects.json` | Project data |
 | `README.md` | This file |
 

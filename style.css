@@ -1,4 +1,4 @@
-/* Colors for light mode (default) */
+/* Site colors */
 :root{
   --bg: #fafaf8;
   --surface: #ffffff;
@@ -8,18 +8,6 @@
   --accent: #1f6f5c;
   --accent-soft: #e3f1ec;
   --on-accent: #ffffff;
-}
-
-/* Colors for dark mode, turned on by script.js */
-body.dark{
-  --bg: #111413;
-  --surface: #1a1e1d;
-  --text: #e9ecea;
-  --muted: #a3aba8;
-  --border: #2c3331;
-  --accent: #62c7a8;
-  --accent-soft: #1c3530;
-  --on-accent: #0f1211;
 }
 
 *{
@@ -112,24 +100,6 @@ p{
 
 .nav-links a:hover{
   color: var(--accent);
-}
-
-.theme-btn{
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  padding: 6px 12px;
-  border: 1px solid var(--border);
-  border-radius: 999px;
-  background: var(--surface);
-  color: var(--text);
-  font: inherit;
-  font-size: 14px;
-  cursor: pointer;
-}
-
-.theme-btn:hover{
-  border-color: var(--accent);
 }
 
 /* Page layout */
@@ -413,15 +383,15 @@ section h3{
   }
 
   .nav-inner{
-    flex-wrap: wrap;
-    justify-content: center;
-    padding: 10px 16px;
-    gap: 8px;
+    padding: 10px 12px;
   }
 
   .nav-links{
-    justify-content: center;
-    gap: 6px 16px;
+    gap: 4px 14px;
+  }
+
+  .nav-links a{
+    font-size: 14px;
   }
 
   .wrap{
