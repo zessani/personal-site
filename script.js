@@ -114,5 +114,38 @@ function loadProjects(){
     })
 }
 
+function setTheme(theme){
+  var button = document.getElementById('theme-toggle')
+  var label = document.getElementById('theme-label')
+  if(theme === 'dark'){
+    document.body.classList.add('dark')
+    label.textContent = 'Light'
+    button.setAttribute('aria-pressed', 'true')
+  }
+  else{
+    document.body.classList.remove('dark')
+    label.textContent = 'Dark'
+    button.setAttribute('aria-pressed', 'false')
+  }
+  localStorage.setItem('theme', theme)
+}
+
+function toggleTheme(){
+  if(document.body.classList.contains('dark')){
+    setTheme('light')
+  }
+  else{
+    setTheme('dark')
+  }
+}
+
+// Light mode is the default unless dark was saved last visit
+if(localStorage.getItem('theme') === 'dark'){
+  setTheme('dark')
+}
+document.getElementById('theme-toggle').addEventListener('click', toggleTheme)
+
+document.getElementById('year').textContent = new Date().getFullYear()
+
 setupFilters()
 loadProjects()
